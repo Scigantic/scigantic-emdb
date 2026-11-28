@@ -7,6 +7,8 @@
 
 Search every structure in [EMDB](https://www.ebi.ac.uk/emdb/), EMBL-EBI's public archive of 3D cryo-EM density maps, from Python: 60,895 entries by protein, organism, resolution, molecular weight, ligand, microscope and PDB cross-reference. Then load a map as a NumPy array in two calls.
 
+## Quickstart
+
 ```bash
 pip install "scigantic-emdb[maps]"
 ```
